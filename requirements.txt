@@ -1,0 +1,5 @@
+gradio>=4.0
+diffusers>=0.27.2
+transformers
+torch
+Pillow
